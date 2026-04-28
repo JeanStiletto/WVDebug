@@ -1,0 +1,6 @@
+## Title: WVDebug
+## Interface: 20505
+## Notes: Temporary debug helper for WowVision
+## SavedVariables: WVDebugData, WVDebugLog
+
+WVDebug.lua
